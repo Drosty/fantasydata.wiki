@@ -1,14 +1,14 @@
- - [ ] GET  Are Games In Progress
- - [ ] GET  Box Score
- - [ ] GET  Box Scores
- - [ ] GET  Box Scores Active
- - [ ] GET  Box Scores Delta
- - [ ] GET  Box Scores Delta (Current Week)
- - [ ] GET  Box Scores Final
- - [ ] GET  Box Scores Live
- - [ ] GET  Bye Weeks
- - [ ] GET  Daily Fantasy Players
- - [ ] GET  Daily Fantasy Scoring
+ - [x] GET  Are Games In Progress
+ - [x] GET  Box Score
+ - [x] GET  Box Scores
+ - [x] GET  Box Scores Active
+ - [x] GET  Box Scores Delta
+ - [x] GET  Box Scores Delta (Current Week)
+ - [x] GET  Box Scores Final
+ - [x] GET  Box Scores Live
+ - [x] GET  Bye Weeks
+ - [x] GET  Daily Fantasy Players
+ - [x] GET  Daily Fantasy Scoring
  - [ ] GET  Error Sample
  - [ ] GET  Fantasy Defense Game Stats
  - [ ] GET  Fantasy Defense Game Stats (Projected)
