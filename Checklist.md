@@ -10,10 +10,10 @@
  - [x] GET  Daily Fantasy Players
  - [x] GET  Daily Fantasy Scoring
  - [ ] GET  Error Sample
- - [ ] GET  Fantasy Defense Game Stats
- - [ ] GET  Fantasy Defense Game Stats (Projected)
- - [ ] GET  Fantasy Defense Season Stats
- - [ ] GET  Fantasy Defense Season Stats (Projected)
+ - [x] GET  Fantasy Defense Game Stats
+ - [x] GET  Fantasy Defense Game Stats (Projected)
+ - [x] GET  Fantasy Defense Season Stats
+ - [x] GET  Fantasy Defense Season Stats (Projected)
  - [ ] GET  Fantasy Players by ADP
  - [ ] GET  Game Stats by Season
  - [ ] GET  Game Stats by Week
