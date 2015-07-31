@@ -52,6 +52,6 @@
  - [ ] GET  Teams Active
  - [ ] GET  Teams by Season
  - [ ] GET  Timeframes
- - [ ] GET  Week Current
- - [ ] GET  Week Last Completed
- - [ ] GET  Week Upcoming
+ - [x] GET  Week Current
+ - [x] GET  Week Last Completed
+ - [x] GET  Week Upcoming
