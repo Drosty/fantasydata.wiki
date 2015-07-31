@@ -45,7 +45,7 @@
  - [ ] GET  Season Current
  - [ ] GET  Season Last Completed
  - [ ] GET  Season Upcoming
- - [ ] GET  Stadiums
+ - [x] GET  Stadiums
  - [ ] GET  Standings
  - [ ] GET  Team Game Stats
  - [ ] GET  Team Season Stats
