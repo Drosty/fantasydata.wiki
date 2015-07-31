@@ -24,10 +24,10 @@
  - [x] GET  News by Player
  - [x] GET  News by Team
  - [x] GET  News Recent
- - [ ] GET  Player Details by Available
- - [ ] GET  Player Details by Free Agents
- - [ ] GET  Player Details by Player
- - [ ] GET  Player Details by Team
+ - [x] GET  Player Details by Available
+ - [x] GET  Player Details by Free Agents
+ - [x] GET  Player Details by Player
+ - [x] GET  Player Details by Team
  - [ ] GET  Player Game Stats by Player
  - [ ] GET  Player Game Stats by Player (Projected)
  - [ ] GET  Player Game Stats by Team
