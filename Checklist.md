@@ -49,8 +49,8 @@
  - [ ] GET  Standings
  - [ ] GET  Team Game Stats
  - [ ] GET  Team Season Stats
- - [ ] GET  Teams Active
- - [ ] GET  Teams by Season
+ - [x] GET  Teams Active
+ - [x] GET  Teams by Season
  - [ ] GET  Timeframes
  - [x] GET  Week Current
  - [x] GET  Week Last Completed
