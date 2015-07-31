@@ -28,10 +28,10 @@
  - [x] GET  Player Details by Free Agents
  - [x] GET  Player Details by Player
  - [x] GET  Player Details by Team
- - [ ] GET  Player Game Stats by Player
- - [ ] GET  Player Game Stats by Player (Projected)
- - [ ] GET  Player Game Stats by Team
- - [ ] GET  Player Game Stats by Team (Projected)
+ - [x] GET  Player Game Stats by Player
+ - [x] GET  Player Game Stats by Player (Projected)
+ - [x] GET  Player Game Stats by Team
+ - [x] GET  Player Game Stats by Team (Projected)
  - [ ] GET  Player Game Stats by Week
  - [ ] GET  Player Game Stats Delta
  - [ ] GET  Player Season Stats (Projected)
