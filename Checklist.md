@@ -15,8 +15,8 @@
  - [x] GET  Fantasy Defense Season Stats
  - [x] GET  Fantasy Defense Season Stats (Projected)
  - [ ] GET  Fantasy Players by ADP
- - [ ] GET  Game Stats by Season
- - [ ] GET  Game Stats by Week
+ - [x] GET  Game Stats by Season
+ - [x] GET  Game Stats by Week
  - [ ] GET  Injuries
  - [ ] GET  Injuries by Team
  - [ ] GET  League Leaders by Season
