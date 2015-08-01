@@ -14,7 +14,7 @@
  - [x] GET  Fantasy Defense Game Stats (Projected)
  - [x] GET  Fantasy Defense Season Stats
  - [x] GET  Fantasy Defense Season Stats (Projected)
- - [ ] GET  Fantasy Players by ADP
+ - [x] GET  Fantasy Players by ADP
  - [x] GET  Game Stats by Season
  - [x] GET  Game Stats by Week
  - [ ] GET  Injuries
@@ -32,8 +32,8 @@
  - [x] GET  Player Game Stats by Player (Projected)
  - [x] GET  Player Game Stats by Team
  - [x] GET  Player Game Stats by Team (Projected)
- - [ ] GET  Player Game Stats by Week
- - [ ] GET  Player Game Stats Delta
+ - [x] GET  Player Game Stats by Week
+ - [x] GET  Player Game Stats Delta
  - [ ] GET  Player Season Stats (Projected)
  - [ ] GET  Player Season Stats by Player
  - [ ] GET  Player Season Stats by Player (Projected)
