@@ -39,7 +39,7 @@
  - [ ] GET  Player Season Stats by Player (Projected)
  - [ ] GET  Player Season Stats by Team
  - [ ] GET  Player Season Stats by Team (Projected)
- - [ ] GET  Schedule
+ - [x] GET  Schedule
  - [ ] GET  Scores by Season
  - [ ] GET  Scores by Week
  - [ ] GET  Season Current
