@@ -53,7 +53,7 @@ Using this to keep track of which API Endpoints have been implemented or not.
  - [ ] GET  Team Season Stats
  - [x] GET  Teams Active
  - [x] GET  Teams by Season
- - [ ] GET  Timeframes
+ - [x] GET  Timeframes
  - [x] GET  Week Current
  - [x] GET  Week Last Completed
  - [x] GET  Week Upcoming
