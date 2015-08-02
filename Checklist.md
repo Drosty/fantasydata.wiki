@@ -44,9 +44,9 @@ Using this to keep track of which API Endpoints have been implemented or not.
  - [x] GET  Schedule
  - [ ] GET  Scores by Season
  - [ ] GET  Scores by Week
- - [ ] GET  Season Current
- - [ ] GET  Season Last Completed
- - [ ] GET  Season Upcoming
+ - [x] GET  Season Current
+ - [x] GET  Season Last Completed
+ - [x] GET  Season Upcoming
  - [x] GET  Stadiums
  - [x] GET  Standings
  - [ ] GET  Team Game Stats
