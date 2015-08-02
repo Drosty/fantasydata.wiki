@@ -19,8 +19,8 @@ Using this to keep track of which API Endpoints have been implemented or not.
  - [x] GET  Fantasy Players by ADP
  - [x] GET  Game Stats by Season
  - [x] GET  Game Stats by Week
- - [ ] GET  Injuries
- - [ ] GET  Injuries by Team
+ - [x] GET  Injuries
+ - [x] GET  Injuries by Team
  - [ ] GET  League Leaders by Season
  - [ ] GET  League Leaders by Week
  - [x] GET  News by Player
