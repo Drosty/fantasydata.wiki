@@ -1,3 +1,5 @@
+Using this to keep track of which API Endpoints have been implemented or not.
+
  - [x] GET  Are Games In Progress
  - [ ] GET  Box Score
  - [ ] GET  Box Scores
