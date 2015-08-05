@@ -21,8 +21,8 @@ Using this to keep track of which API Endpoints have been implemented or not.
  - [x] GET  Game Stats by Week
  - [x] GET  Injuries
  - [x] GET  Injuries by Team
- - [ ] GET  League Leaders by Season
- - [ ] GET  League Leaders by Week
+ - [x] GET  League Leaders by Season
+ - [x] GET  League Leaders by Week
  - [x] GET  News by Player
  - [x] GET  News by Team
  - [x] GET  News Recent
