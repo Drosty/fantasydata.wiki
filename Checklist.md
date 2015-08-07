@@ -1,11 +1,11 @@
 Using this to keep track of which API Endpoints have been implemented or not.
 
  - [x] GET  Are Games In Progress
- - [ ] GET  Box Score
- - [ ] GET  Box Scores
- - [ ] GET  Box Scores Active
- - [ ] GET  Box Scores Delta
- - [ ] GET  Box Scores Delta (Current Week)
+ - [x] GET  Box Score
+ - [x] GET  Box Scores
+ - [x] GET  Box Scores Active
+ - [x] GET  Box Scores Delta
+ - [x] GET  Box Scores Delta (Current Week)
  - [ ] GET  Box Scores Final
  - [ ] GET  Box Scores Live
  - [x] GET  Bye Weeks
